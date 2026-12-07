@@ -1,8 +1,8 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="" width="100%" />
 
-<a href="https://evercurrent.ai"><img src="https://terminal-identity-opal.vercel.app/api?name=Gyan+Bhambhani&amp;username=gyanbhambhani&amp;role=founding+engineer+%40+EverCurrent&amp;tagline=AI+that+has+to+run+on+real+infrastructure.&amp;command=npm+i+canon-lang&amp;avatar=GB&amp;pattern=grid&amp;theme=classic%2Fember&amp;width=980&amp;height=auto&amp;showLangs=on&amp;langStyle=icons&amp;langCount=6&amp;excludeLangs=HTML%2CCSS%2CJupyter+Notebook&amp;stats=repos&amp;motion=boot" width="100%" alt="Gyan Bhambhani, founding engineer at EverCurrent" /></a>
+<h1>Gyan Bhambhani</h1>
 
-<br />
+Founding engineer at [EverCurrent](https://evercurrent.ai). AI that has to run on real infrastructure.
 
 Senior at UC Berkeley (Haas + Data Science, '27). The hard parts of AI I keep running into are outside the model: whose data it can touch, which servers it's allowed on, what a regulator will sign off on. That's pulling me toward AI infrastructure. Robotics is the other thing I can't stop thinking about.
 
