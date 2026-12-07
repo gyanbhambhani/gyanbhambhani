@@ -1,62 +1,54 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="" width="100%" />
 
-### Gyan Bhambhani
-
-Founding engineer at [EverCurrent](https://evercurrent.ai). Senior at UC Berkeley, Haas + Data Science, class of 2027.
-
-I build AI that has to run somewhere real: on a customer's own servers, inside their permissions, past their compliance team. That work keeps pulling me toward AI infrastructure. Robotics is the other thing I can't stop thinking about.
+<a href="https://evercurrent.ai"><img src="https://terminal-identity-opal.vercel.app/api?name=Gyan+Bhambhani&amp;username=gyanbhambhani&amp;role=founding+engineer+%40+EverCurrent&amp;tagline=AI+that+has+to+run+on+real+infrastructure.&amp;command=npm+i+canon-lang&amp;avatar=GB&amp;pattern=grid&amp;theme=classic%2Fember&amp;width=980&amp;height=auto&amp;showLangs=on&amp;langStyle=icons&amp;langCount=6&amp;excludeLangs=HTML%2CCSS%2CJupyter+Notebook&amp;stats=repos&amp;motion=boot" width="100%" alt="Gyan Bhambhani, founding engineer at EverCurrent" /></a>
 
 <br />
 
-**Now**
+Senior at UC Berkeley (Haas + Data Science, '27). The hard parts of AI I keep running into are outside the model: whose data it can touch, which servers it's allowed on, what a regulator will sign off on. That's pulling me toward AI infrastructure. Robotics is the other thing I can't stop thinking about.
+
+<br />
 
 <table>
   <tr>
-    <td width="150" valign="top"><b>Signals</b><br /><sub>EverCurrent</sub></td>
-    <td valign="top">Daily briefs for hardware executives, built from each customer's secure data. Calls that used to take weeks land in hours.</td>
+    <td width="50%" valign="top">
+      <h3>⌁ Signals</h3>
+      <sub>EVERCURRENT</sub>
+      <p>Daily briefs for hardware executives, built from each customer's secure data. Calls that took weeks now land in hours.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>⌁ <a href="https://www.npmjs.com/package/canon-lang">Canon</a></h3>
+      <sub>OPEN SOURCE · <code>npm i canon-lang</code></sub>
+      <p>A deterministic language for AI coding agents. One way to do each thing; compiles to the languages people already ship.</p>
+    </td>
   </tr>
   <tr>
-    <td valign="top"><b><a href="https://www.npmjs.com/package/canon-lang">Canon</a></b><br /><sub>open source</sub></td>
-    <td valign="top">A deterministic language for AI coding agents, with one way to do each thing. Agents write and fix Canon; it compiles to the languages people already ship. <code>npm i canon-lang</code></td>
-  </tr>
-  <tr>
-    <td valign="top"><b><a href="https://localghosted.com">Ghost</a></b><br /><sub>private beta</sub></td>
-    <td valign="top">Lets AI vendors deploy onto air-gapped, on-prem servers, so regulated customers can buy without sending a byte to the cloud.</td>
-  </tr>
-  <tr>
-    <td valign="top"><b>Alpha Labs</b><br /><sub>research</sub></td>
-    <td valign="top">A quant fund where several models argue every trade on backtested data. Nothing executes without consensus.</td>
+    <td width="50%" valign="top">
+      <h3>⌁ <a href="https://localghosted.com">Ghost</a></h3>
+      <sub>PRIVATE BETA</sub>
+      <p>Lets AI vendors deploy onto air-gapped, on-prem servers, so regulated customers can buy without sending a byte to the cloud.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>⌁ Alpha Labs</h3>
+      <sub>RESEARCH</sub>
+      <p>A quant fund where several models argue every trade on backtested data. Nothing executes without consensus.</p>
+    </td>
   </tr>
 </table>
 
 <br />
 
-**Tools**
+<img src="https://isometric-contributions-spectrewolf8.onrender.com/api/graph?username=gyanbhambhani&amp;theme=custom&amp;colors=1c1a1f%2C4a2418%2C8a3a1e%2Cd9622f%2Cff9b6a&amp;bg=151318&amp;border=2c2730&amp;accent=ff9b6a&amp;stats=true&amp;width=1000&amp;height=520" width="100%" alt="Isometric GitHub contribution graph" />
 
-![Python](https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=flat-square&logo=typescript&logoColor=white)
-![Java](https://img.shields.io/badge/Java-0d1117?style=flat-square&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C++-0d1117?style=flat-square&logo=cplusplus&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-0d1117?style=flat-square&logo=fastapi&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-0d1117?style=flat-square&logo=nodedotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-0d1117?style=flat-square&logo=nextdotjs&logoColor=white)
-![Postgres](https://img.shields.io/badge/Postgres-0d1117?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-0d1117?style=flat-square&logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-0d1117?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-0d1117?style=flat-square&logo=kubernetes&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-0d1117?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik0xNy41IDE5SDlhNyA3IDAgMSAxIDYuNzEtOWgxLjc5YTQuNSA0LjUgMCAxIDEgMCA5WiIvPjwvc3ZnPg==&logoColor=white)
-![GCP](https://img.shields.io/badge/GCP-0d1117?style=flat-square&logo=googlecloud&logoColor=white)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,ts,java,cpp,fastapi,nodejs,react,nextjs,postgres,redis,docker,kubernetes,aws,gcp&perline=14" alt="Python, TypeScript, Java, C++, FastAPI, Node.js, React, Next.js, Postgres, Redis, Docker, Kubernetes, AWS, GCP" />
+</p>
 
 <br />
 
-**Off the keyboard**
-
+<sub>OFF THE KEYBOARD</sub><br />
 I run Haas student government and HBSA, lead the Real Estate Investment Group, and hold a California real estate license because I wanted to see how deals actually close.
 
-<br />
+<br /><br />
 
-If you're building AI that has to survive real infrastructure, I'd like to hear about it.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NSAyMC40NWgtMy41NnYtNS41N2MwLTEuMzMtLjAyLTMuMDQtMS44NS0zLjA0LTEuODUgMC0yLjE0IDEuNDUtMi4xNCAyLjk0djUuNjdIOS4zNVY5aDMuNDF2MS41NmguMDVjLjQ4LS45IDEuNjQtMS44NSAzLjM3LTEuODUgMy42IDAgNC4yNyAyLjM3IDQuMjcgNS40NnY2LjI4ek01LjM0IDcuNDNhMi4wNiAyLjA2IDAgMSAxIDAtNC4xMyAyLjA2IDIuMDYgMCAwIDEgMCA0LjEzek03LjEyIDIwLjQ1SDMuNTZWOWgzLjU2djExLjQ1ek0yMi4yMiAwSDEuNzdDLjc5IDAgMCAuNzcgMCAxLjczdjIwLjU0QzAgMjMuMjMuNzkgMjQgMS43NyAyNGgyMC40NWMuOTggMCAxLjc4LS43NyAxLjc4LTEuNzNWMS43M0MyNCAuNzcgMjMuMiAwIDIyLjIyIDB6Ii8+PC9zdmc+&logoColor=white)](https://www.linkedin.com/in/gyanbhambhani)
-[![Email](https://img.shields.io/badge/gyanb@berkeley.edu-0d1117?style=flat-square&logo=gmail&logoColor=white)](mailto:gyanb@berkeley.edu)
+<sub>REACH ME</sub><br />
+If you're building AI that has to survive real infrastructure, I'd like to hear about it: [LinkedIn](https://www.linkedin.com/in/gyanbhambhani) · [gyanb@berkeley.edu](mailto:gyanb@berkeley.edu)
