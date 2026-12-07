@@ -2,7 +2,7 @@
 
 <h1>Gyan Bhambhani</h1>
 
-Founding engineer at [EverCurrent](https://evercurrent.ai). AI that has to run on real infrastructure.
+Driven by meaningful connection. AI engineer focused on venture-backed innovation and early-stage ecosystems.
 
 Senior at UC Berkeley (Haas + Data Science, '27). The hard parts of AI I keep running into are outside the model: whose data it can touch, which servers it's allowed on, what a regulator will sign off on. That's pulling me toward AI infrastructure. Robotics is the other thing I can't stop thinking about.
 
