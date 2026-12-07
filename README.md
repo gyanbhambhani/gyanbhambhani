@@ -52,7 +52,7 @@ Senior at UC Berkeley (Haas + Data Science, '27). The hard parts of AI I keep ru
 <br />
 
 <sub>OFF THE KEYBOARD</sub><br />
-I run the Student Government at Haas, the Real Estate Investment Group, and the Private Equity Club.
+I run the student government at Haas, lead the Real Estate Investment Group and the Private Equity Club, and hold a California real estate license.
 
 <br /><br />
 
