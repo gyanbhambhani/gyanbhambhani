@@ -1,5 +1,5 @@
 <h1 align="center">Gyan Bhambhani</h1>
-<p align="center"><b>AI engineer working on the layer between the model and the messy place it has to run.</b></p>
+<p align="center"><b>AI Engineer working on real world applications.</b></p>
 
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
@@ -19,7 +19,7 @@ Daily briefs for hardware executives, generated from each customer's secure data
 **[Canon](https://www.npmjs.com/package/canon-lang)**
 A deterministic programming language built for AI coding agents. One way to do each thing. Agents write, read, and fix in Canon, and it compiles out to the languages humans already ship. Live on npm as `canon-lang`.
 
-**Ghost**
+**[Ghost](https://localghosted.com)**
 Packages AI software so vendors can deploy onto air-gapped, on-prem customer servers. Opens the door to regulated industries that can't send a byte to the cloud. Private for now while I work with design partners.
 
 **Alpha Labs**
@@ -74,5 +74,3 @@ If you're building AI that has to survive contact with real infrastructure, I'd 
   <a href="https://www.linkedin.com/in/gyanbhambhani" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="36" height="36" /></a>&nbsp;&nbsp;
   <a href="mailto:gyanb@berkeley.edu" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Email" width="36" height="36" /></a>
 </p>
-
-<p align="center"><sub>Template by <a href="https://www.gitskins.com/creators/himanshu201031">himanshu201031</a> via <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
