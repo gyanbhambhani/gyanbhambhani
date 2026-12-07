@@ -37,10 +37,16 @@ Senior at UC Berkeley (Haas + Data Science, '27). The hard parts of AI I keep ru
 
 <br />
 
-<img src="https://isometric-contributions-spectrewolf8.onrender.com/api/graph?username=gyanbhambhani&amp;theme=custom&amp;colors=1c1a1f%2C4a2418%2C8a3a1e%2Cd9622f%2Cff9b6a&amp;bg=151318&amp;border=2c2730&amp;accent=ff9b6a&amp;stats=true&amp;width=1000&amp;height=520" width="100%" alt="Isometric GitHub contribution graph" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://isometric-contributions-spectrewolf8.onrender.com/api/graph?username=gyanbhambhani&amp;theme=custom&amp;stats=true&amp;width=1000&amp;height=520&amp;colors=1c1a1f%2C4a2418%2C8a3a1e%2Cd9622f%2Cff9b6a&amp;bg=151318&amp;border=2c2730&amp;accent=ff9b6a" />
+  <img src="https://isometric-contributions-spectrewolf8.onrender.com/api/graph?username=gyanbhambhani&amp;theme=custom&amp;stats=true&amp;width=1000&amp;height=520&amp;colors=ebe6e1%2Cf6c7ad%2Cee9a6c%2Cd9622f%2Ca8431a&amp;bg=ffffff&amp;border=e5ddd6&amp;accent=c4501f" width="100%" alt="Isometric GitHub contribution graph" />
+</picture>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,ts,java,cpp,fastapi,nodejs,react,nextjs,postgres,redis,docker,kubernetes,aws,gcp&perline=14" alt="Python, TypeScript, Java, C++, FastAPI, Node.js, React, Next.js, Postgres, Redis, Docker, Kubernetes, AWS, GCP" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Cjava%2Ccpp%2Cfastapi%2Cnodejs%2Creact%2Cnextjs%2Cpostgres%2Credis%2Cdocker%2Ckubernetes%2Caws%2Cgcp&amp;perline=14&amp;theme=dark" />
+    <img src="https://skillicons.dev/icons?i=py,ts,java,cpp,fastapi,nodejs,react,nextjs,postgres,redis,docker,kubernetes,aws,gcp&amp;perline=14&amp;theme=light" alt="Python, TypeScript, Java, C++, FastAPI, Node.js, React, Next.js, Postgres, Redis, Docker, Kubernetes, AWS, GCP" />
+  </picture>
 </p>
 
 <br />
