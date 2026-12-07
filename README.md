@@ -1,76 +1,62 @@
-<h1 align="center">Gyan Bhambhani</h1>
-<p align="center"><b>AI Engineer working on real world applications.</b></p>
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="" width="100%" />
 
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+### Gyan Bhambhani
 
-## About
+Founding engineer at [EverCurrent](https://evercurrent.ai). Senior at UC Berkeley, Haas + Data Science, class of 2027.
 
-Senior at UC Berkeley, finishing a BS in Business (Haas, Global Management) and a BA in Data Science, class of 2027. Founding engineer at [EverCurrent](https://evercurrent.ai), where I build AI for hardware teams and sit forward-deployed with the customers using it.
+I build AI that has to run somewhere real: on a customer's own servers, inside their permissions, past their compliance team. That work keeps pulling me toward AI infrastructure. Robotics is the other thing I can't stop thinking about.
 
-Most interesting problems I've hit live outside the model: whose data it can touch, which servers it's allowed on, what a regulator will sign off on. That's where I spend my time, and it's pulling me toward AI infrastructure. Robotics is the other thing I can't stop thinking about.
+<br />
 
-Off the keyboard I run Haas student government and HBSA, lead the Real Estate Investment Group, and hold a California real estate license because I wanted to see how deals actually close.
+**Now**
 
-## What I'm building
+<table>
+  <tr>
+    <td width="150" valign="top"><b>Signals</b><br /><sub>EverCurrent</sub></td>
+    <td valign="top">Daily briefs for hardware executives, built from each customer's secure data. Calls that used to take weeks land in hours.</td>
+  </tr>
+  <tr>
+    <td valign="top"><b><a href="https://www.npmjs.com/package/canon-lang">Canon</a></b><br /><sub>open source</sub></td>
+    <td valign="top">A deterministic language for AI coding agents, with one way to do each thing. Agents write and fix Canon; it compiles to the languages people already ship. <code>npm i canon-lang</code></td>
+  </tr>
+  <tr>
+    <td valign="top"><b><a href="https://localghosted.com">Ghost</a></b><br /><sub>private beta</sub></td>
+    <td valign="top">Lets AI vendors deploy onto air-gapped, on-prem servers, so regulated customers can buy without sending a byte to the cloud.</td>
+  </tr>
+  <tr>
+    <td valign="top"><b>Alpha Labs</b><br /><sub>research</sub></td>
+    <td valign="top">A quant fund where several models argue every trade on backtested data. Nothing executes without consensus.</td>
+  </tr>
+</table>
 
-**Signals @ EverCurrent**
-Daily briefs for hardware executives, generated from each customer's secure data through integrations. Priority calls that used to take weeks now land in hours, and mistakes surface early enough to catch.
+<br />
 
-**[Canon](https://www.npmjs.com/package/canon-lang)**
-A deterministic programming language built for AI coding agents. One way to do each thing. Agents write, read, and fix in Canon, and it compiles out to the languages humans already ship. Live on npm as `canon-lang`.
+**Tools**
 
-**[Ghost](https://localghosted.com)**
-Packages AI software so vendors can deploy onto air-gapped, on-prem customer servers. Opens the door to regulated industries that can't send a byte to the cloud. Private for now while I work with design partners.
+![Python](https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=flat-square&logo=typescript&logoColor=white)
+![Java](https://img.shields.io/badge/Java-0d1117?style=flat-square&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C++-0d1117?style=flat-square&logo=cplusplus&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-0d1117?style=flat-square&logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-0d1117?style=flat-square&logo=nodedotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-0d1117?style=flat-square&logo=nextdotjs&logoColor=white)
+![Postgres](https://img.shields.io/badge/Postgres-0d1117?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-0d1117?style=flat-square&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-0d1117?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-0d1117?style=flat-square&logo=kubernetes&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-0d1117?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik0xNy41IDE5SDlhNyA3IDAgMSAxIDYuNzEtOWgxLjc5YTQuNSA0LjUgMCAxIDEgMCA5WiIvPjwvc3ZnPg==&logoColor=white)
+![GCP](https://img.shields.io/badge/GCP-0d1117?style=flat-square&logo=googlecloud&logoColor=white)
 
-**Alpha Labs**
-An AI quant fund where several models argue every trade thesis against each other on backtested data, and nothing executes without consensus. The models learn to read fear, greed, and overreaction in the market without picking up those habits themselves.
+<br />
 
-## Stack
+**Off the keyboard**
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="44" height="44" />&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="44" height="44" />&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="44" height="44" />&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="44" height="44" />&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="44" height="44" />
-</p>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="FastAPI" width="44" height="44" />&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="44" height="44" />&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="44" height="44" />&nbsp;
-  <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="44" height="44" />&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="44" height="44" />
-</p>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="44" height="44" />&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="44" height="44" />&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="44" height="44" />&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="44" height="44" />&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="44" height="44" />&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="44" height="44" />&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="44" height="44" />&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="44" height="44" />
-</p>
-<p align="center"><sub>Plus the parts that don't fit in an icon: LLM systems, vector search, and quantitative modeling.</sub></p>
+I run Haas student government and HBSA, lead the Real Estate Investment Group, and hold a California real estate license because I wanted to see how deals actually close.
 
-## Activity
+<br />
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=gyanbhambhani&theme=github-dark&mode=dark" alt="GitHub stats" width="49%" />
-  <img src="https://streak-stats.demolab.com/?user=gyanbhambhani&theme=nightowl&hide_border=true&cache_seconds=86400" alt="GitHub streak" width="49%" />
-</p>
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=gyanbhambhani&theme=github-dark&mode=dark" alt="Top languages" />
-</p>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=gyanbhambhani&theme=github-dark&mode=dark" alt="Contribution heatmap" />
-</p>
+If you're building AI that has to survive real infrastructure, I'd like to hear about it.
 
-## Reach me
-
-If you're building AI that has to survive contact with real infrastructure, I'd like to hear about it.
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/gyanbhambhani" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="36" height="36" /></a>&nbsp;&nbsp;
-  <a href="mailto:gyanb@berkeley.edu" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Email" width="36" height="36" /></a>
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NSAyMC40NWgtMy41NnYtNS41N2MwLTEuMzMtLjAyLTMuMDQtMS44NS0zLjA0LTEuODUgMC0yLjE0IDEuNDUtMi4xNCAyLjk0djUuNjdIOS4zNVY5aDMuNDF2MS41NmguMDVjLjQ4LS45IDEuNjQtMS44NSAzLjM3LTEuODUgMy42IDAgNC4yNyAyLjM3IDQuMjcgNS40NnY2LjI4ek01LjM0IDcuNDNhMi4wNiAyLjA2IDAgMSAxIDAtNC4xMyAyLjA2IDIuMDYgMCAwIDEgMCA0LjEzek03LjEyIDIwLjQ1SDMuNTZWOWgzLjU2djExLjQ1ek0yMi4yMiAwSDEuNzdDLjc5IDAgMCAuNzcgMCAxLjczdjIwLjU0QzAgMjMuMjMuNzkgMjQgMS43NyAyNGgyMC40NWMuOTggMCAxLjc4LS43NyAxLjc4LTEuNzNWMS43M0MyNCAuNzcgMjMuMiAwIDIyLjIyIDB6Ii8+PC9zdmc+&logoColor=white)](https://www.linkedin.com/in/gyanbhambhani)
+[![Email](https://img.shields.io/badge/gyanb@berkeley.edu-0d1117?style=flat-square&logo=gmail&logoColor=white)](mailto:gyanb@berkeley.edu)
